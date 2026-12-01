@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #222;
+}
+
+/* Home Page */
+
+body > h1 {
+    text-align: center;
+    margin-top: 100px;
+    color: #2563eb;
+}
+
+body > p {
+    text-align: center;
+    color: #666;
+    margin: 10px;
+}
+
+body > a {
+    display: block;
+    width: 180px;
+    margin: 15px auto;
+    padding: 12px;
+    text-align: center;
+    text-decoration: none;
+    background: #2563eb;
+    color: white;
+    border-radius: 6px;
+}
+
+body > a:hover {
+    background: #1d4ed8;
+}
+
+/* Login & Register */
+
+form {
+    width: 380px;
+    margin: 60px auto 20px;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px #0002;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 11px;
+    margin-top: 6px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button {
+    width: 100%;
+    padding: 11px;
+    border: none;
+    border-radius: 5px;
+    background: #2563eb;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #1d4ed8;
+}
+
+body > h1 + p {
+    margin-top: 10px;
+}
+
+/* Message */
+
+form + br + a {
+    color: #2563eb;
+    background: none;
+}
+
+@media (max-width: 500px) {
+    form {
+        width: 90%;
+    }
+}
